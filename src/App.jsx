@@ -5,17 +5,17 @@ import About from './components/sections/About.jsx';
 import './App.css'
 
 function App() {
- 
+
   return (
     <>
-     <div className="min-h-screen bg-black pb-[100vh]">
-      <Navbar/>
+      <div className="min-h-screen bg-black pb-[100vh]">
+        <Navbar />
 
-      <main>
-        <Hero/>
-        <About/>
-      </main>
-     </div>
+        <main>
+          <Hero />
+          <About />
+        </main>
+      </div>
     </>
   )
 }
