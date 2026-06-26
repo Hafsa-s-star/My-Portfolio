@@ -5,7 +5,11 @@ export const PERSONAL_INFO = {
     location: 'Pakistan , karachi',
     tagline: 'Building Modern Web Experiences',
     resume: '../public/Hafsa_Bilal_CV.pdf',
-    bio: 'I am a passionate MERN Stack Developer specializing in building modern, responsive, and user-friendly web applications. I work with MongoDB, Express.js, React, and Node.js to create full-stack solutions that are scalable and efficient. I enjoy turning ideas into real-world projects and continuously improving my skills by learning new technologies and best practices.'
+    bio: [
+        'I am a passionate MERN Stack Developer specializing in building modern, responsive, and user-friendly web applications. I work with MongoDB, Express.js, React, and Node.js to create full-stack solutions that are scalable and efficient. I enjoy turning ideas into real-world projects and continuously improving my skills by learning new technologies and best practices.',
+         "I love building responsive web applications.",
+         "I enjoy learning new technologies."
+    ]
 }
 
 export const SOCIAL_LINKS = {
