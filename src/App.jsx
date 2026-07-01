@@ -5,6 +5,7 @@ import About from './components/sections/About.jsx';
 import Skills from './components/sections/Skills.jsx';
 import Projects from './components/sections/Projects.jsx';
 import Services from './components/sections/Services.jsx';
+import Testimonal from './components/sections/Testimonal.jsx'
 import './App.css';
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Skills />
           <Projects/>
           <Services />
+          <Testimonal />
         </main>
       </div>
     </>
