@@ -16,7 +16,7 @@ export const PERSONAL_INFO = {
 
 export const SOCIAL_LINKS = {
     github: 'https://github.com/Hafsa-s-star',
-    linkedln: 'https://www.linkedin.com/in/hafsa-bilal-72a54932b/'
+    linkedin: 'https://www.linkedin.com/in/hafsa-bilal-72a54932b/'
 }
 
 export const STATS = [
