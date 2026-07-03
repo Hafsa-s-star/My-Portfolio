@@ -7,13 +7,14 @@ import Projects from './components/sections/Projects.jsx';
 import Services from './components/sections/Services.jsx';
 import Testimonal from './components/sections/Testimonal.jsx';
 import Contact from './components/sections/Contact.jsx';
+import Footer from './components/animations/layout/Footer.jsx';
 import './App.css';
 
 function App() {
 
   return (
     <>
-      <div className="min-h-screen bg-black pb-[100vh]">
+      <div className="min-h-screen bg-black">
         <Navbar />
 
         <main>
@@ -25,6 +26,8 @@ function App() {
           <Testimonal />
           <Contact />
         </main>
+
+        <Footer />
       </div>
     </>
   )

@@ -32,28 +32,28 @@
     demoUrl: "https://hafsa-s-star.github.io/Ecommerce-Website-Beauty-Products-/",
     githubUrl: "https://github.com/Hafsa-s-star"
   },
-  {
-    id: 4,
-    title: "Rich-Text Editor",
-    description: "Writing and Styling Things",
-    image: "/images/Project/project2.png",
-    category: "Web Apps",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    metrics: "60% improved writing efficiency",
-    demoUrl: "https://hafsa-s-star.github.io/Rich-Text-Editor/",
-    githubUrl: "https://github.com/Hafsa-s-star"
-  },
-  {
-    id: 5,
-    title: "Game",
-    description: "Fighter Game",
-    image: "/images/Project/project4.png",
-    category: "Full Stack",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    metrics: "90% positive user feedback",
-    demoUrl: "https://hafsa-s-star.github.io/Game/",
-    githubUrl: "https://github.com/Hafsa-s-star"
-  },
+   {
+  id: 4,
+  title: "To-Do App",
+  description: "A simple app to manage daily tasks.",
+  image: "/images/Project/project2.png",
+  category: "Web Apps",
+  technologies: ["HTML", "CSS", "JavaScript"],
+  metrics: "Improved task organization",
+  demoUrl: "https://hafsa-s-star.github.io/Class-To-do-App/",
+  githubUrl: "https://github.com/Hafsa-s-star"
+},
+{
+  id: 5,
+  title: "Quiz App",
+  description: "An interactive app for taking quizzes.",
+  image: "/images/Project/project4.png",
+  category: "Web Apps",
+  technologies: ["HTML", "CSS", "JavaScript"],
+  metrics: "Instant score calculation",
+  demoUrl: "https://hafsa-s-star.github.io/Quiz-App/",
+  githubUrl: "https://github.com/Hafsa-s-star"
+},
   {
     id: 6,
     title: "SMIT Portal",
