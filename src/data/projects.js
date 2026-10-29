@@ -1,13 +1,13 @@
  export const projects = [
   {
     id: 1,
-    title: "TERE App",
-    description: "Ride Booking App",
+    title: "Post App",
+    description: "Post your thoughts and share with the world",
     image: "/images/Project/project6.png",
-    category: "UI Components",
-    technologies: ["HTML", "CSS", "Figma"],
+    category: "Web Apps",
+    technologies: ["HTML", "CSS", "JavaScript","Supabase"],
     metrics: "35% better user engagement",
-    demoUrl: "https://hafsa-s-star.github.io/TERE/",
+    demoUrl: "https://post-app-supabase.netlify.app/",
     githubUrl: "https://github.com/Hafsa-s-star"
   },
   {
@@ -18,18 +18,18 @@
     category: "Web Apps",
     technologies: ["HTML", "CSS", "JavaScript"],
     metrics: "50% faster calculations",
-    demoUrl: "hafsacalculator.netlify.app",
+    demoUrl: "https://hafsacalculator.netlify.app",
     githubUrl: "https://github.com/Hafsa-s-star"
   },
   {
     id: 3,
-    title: "Ecommerce Website (Beauty App)",
-    description: "Purchase beauty products",
-    image: "/images/Project/project3.png",
-    category: "UI Components",
-    technologies: ["HTML", "CSS", "JavaScript"],
+    title: "Ecommerce Website (FreshMarket)",
+    description: "An online platform for ordering fresh fruits and vegetables.",
+    image: "/images/Project/ecommerce.png",
+    category: "All",
+    technologies: ["HTML", "CSS", "JavaScript","React","Node.js","Express.js","MongoDB"],
     metrics: "40% increase in conversions",
-    demoUrl: "https://hafsa-s-star.github.io/Ecommerce-Website-Beauty-Products-/",
+    demoUrl: "https://ecommerce-for-backend-r1b2.vercel.app",
     githubUrl: "https://github.com/Hafsa-s-star"
   },
    {
@@ -37,7 +37,7 @@
   title: "To-Do App",
   description: "A simple app to manage daily tasks.",
   image: "/images/Project/project2.png",
-  category: "Web Apps",
+  category: "UI Components",
   technologies: ["HTML", "CSS", "JavaScript"],
   metrics: "Improved task organization",
   demoUrl: "https://hafsa-s-star.github.io/Class-To-do-App/",
@@ -48,7 +48,7 @@
   title: "Quiz App",
   description: "An interactive app for taking quizzes.",
   image: "/images/Project/project4.png",
-  category: "Web Apps",
+  category: "UI Components",
   technologies: ["HTML", "CSS", "JavaScript"],
   metrics: "Instant score calculation",
   demoUrl: "https://hafsa-s-star.github.io/Quiz-App/",
