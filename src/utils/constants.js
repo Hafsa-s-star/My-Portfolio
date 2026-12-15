@@ -4,7 +4,7 @@ export const PERSONAL_INFO = {
     email: 'pakistan.hafsa@gmail.com',
     location: 'Pakistan , karachi',
     tagline: 'Building Modern Web Experiences',
-    resume: '../public/Hafsa_Bilal_CV.pdf',
+    resume: '../public/Hafsa_Bilal_Enhanced_CV.pdf',
     bio: [
         "I am a passionate MERN Stack Developer who enjoys building modern, responsive, and user-friendly web applications. I specialize in creating scalable full-stack solutions using MongoDB, Express.js, React, and Node.js.",
 
